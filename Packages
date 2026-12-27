@@ -62,3 +62,19 @@ Description: Discreet calendar utility with quick app visibility control for roo
 Author: Ashok
 Name: Events
 
+Package: com.ashok.rightback
+Version: 0.1.2-1
+Architecture: iphoneos-arm64
+Maintainer: Ashok
+Installed-Size: 440
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.ashok.rightback_0.1.2-1_iphoneos-arm64.deb
+Size: 39252
+MD5sum: 8aa93a2e1a1d54fe3b0432516600039b
+SHA1: d072b2e35775f375a9e39fc01a8c29309abb641d
+SHA256: 18fa057bdf13d2c71c5edd41d97a3c23f67485ae78aeeadb3ce9f7200c153339
+Section: Tweaks
+Description: Android-style right-edge back gesture for iOS 15/16 rootless, with optional close-app when at root.
+Author: Ashok
+Name: RightBack
+
