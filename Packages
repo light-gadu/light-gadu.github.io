@@ -14,3 +14,19 @@ Description: Discreet calendar utility with quick app visibility control for roo
 Author: Ashok
 Name: Events
 
+Package: com.ashok.eventshide
+Version: 0.1.1-1
+Architecture: iphoneos-arm64
+Maintainer: Ashok
+Installed-Size: 828
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/com.ashok.eventshide_0.1.1-1_iphoneos-arm64.deb
+Size: 129094
+MD5sum: 13452a99390ebb3877c28d6288c4b68e
+SHA1: c4c2f4b9a1bfaa88da2f211076d09ad5e4424b43
+SHA256: 1f1c37327147ff6a92d7210fb9f9599260a32acbbf1d1504d3f3b5c87a12c790
+Section: Tweaks
+Description: Discreet calendar utility with quick app visibility control for rootless iOS 15/16.
+Author: Ashok
+Name: Events
+
