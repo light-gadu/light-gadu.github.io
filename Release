@@ -1,0 +1,26 @@
+Origin: Events Repo
+Label: Events Repo
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64
+Components: main
+Description: Rootless iOS 15/16 tweaks repository.
+MD5Sum:
+ ecb1e589fd32fc4aa4d4e46236744b05 559 Packages
+ 01fab51d063986c093a606adffbbe0c8 414 Packages.gz
+ 616168f88e0986e8af6dfc32d17d57ae 440 Packages.bz2
+ e5101b7764265bc267d7a0699058193c 488 Packages.xz
+ c1bfccc9cef304ec4cdda0cca6cf2b19 411 Packages.zst
+SHA1:
+ ba4da9914dfbce4d6a8214c3e5f46bac98ab4d01 559 Packages
+ b60ee8c0bc8822c0e34c6992a2fbe93bcc35a86b 414 Packages.gz
+ 6a1ac4563f241a021be14b5f08133b3bba6473f4 440 Packages.bz2
+ 56f21953c6142fbf0d41084bd8dd5b95ca5f39df 488 Packages.xz
+ 2b3f385ff89846a76e9ae2b0145dc1c5c2494ae0 411 Packages.zst
+SHA256:
+ a8f6ef2381eb70144a4a8df394f0876c414c0994ac05a7504cbe9f833087fc8c 559 Packages
+ 6f1ff5f1f4d7362169afa6cb2c3c498e298712e919a41059f240a200e0d66390 414 Packages.gz
+ 589cd8f6e7d8748eb185692b1247bb0600458389a24ec0a606aac4ab64528306 440 Packages.bz2
+ b2c3ac017558e5aead29039d821737cdf1f609d63bb84c124b7884c204fc3164 488 Packages.xz
+ a998af5306f6a16e35eeb8e416075b30f2f1bf5db7b7f4739bafc47a14904938 411 Packages.zst
