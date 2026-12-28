@@ -1,0 +1,100 @@
+{
+  "minVersion": "0.1",
+  "headerImage": "https://light-gadu.github.io/assets/headers/com.light.spatialwallpaper26.png",
+  "tintColor": "#2E6DF5",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "## SpatialWallpaper26\n\nBring the **iOS 26 Spatial Scene 3D parallax Lock Screen wallpaper** to Dopamine rootless (iOS 15 / 16) for **any 2D photo or illustration**.\n\n### Features\n- **28-Step Metal POM Shader** with 6-step binary refinement for silky volumetric parallax\n- **Live 60 FPS GPU Clock Depth Cutout** \u2014 drag the threshold slider and watch subjects slice over `10:31` in real time\n- **Depth Anything V2 Small (CoreML 6)** running in an isolated helper (`/var/jb/usr/libexec/spatial26-depth`) so Settings never hits memory limits \u2014 plus automatic Portrait & Vision fallbacks\n- **Interactive Live 3D Preview** with phone tilt, touch drag, Depth Map heatmap, Clock Depth toggle, and live sliders\n- **Smart Power Management** \u2014 pauses when unlocked, screen off, passcode visible, or in Low Power Mode\n\n### Optional CoreML Model\nTo keep the `.deb` tiny (`~101 KB`), the 47 MB AI weights are optional (Vision fallback works out of the box). See the GitHub README for one-time CoreML model placement instructions.\n\n### Disclaimer\n> **Use at your own risk.** Vibe coded with AI assistance and provided *as is* without warranty.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Information"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "0.1-1"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Released",
+          "text": "2026-12-28"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Developer",
+          "text": "Light Gadu"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Compatibility",
+          "text": "iOS 15.0 \u2013 16.x (Rootless)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Architecture",
+          "text": "iphoneos-arm64"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Section",
+          "text": "Tweaks"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "License",
+          "text": "MIT (Open Source)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Price",
+          "text": "Free"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Links"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Source Code (GitHub)",
+          "action": "https://github.com/light-gadu/SpatialWallpaper26"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Report an Issue",
+          "action": "https://github.com/light-gadu/SpatialWallpaper26/issues"
+        }
+      ]
+    },
+    {
+      "tabname": "Changelog",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 0.1-1  (2026-12-28)",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Initial release of SpatialWallpaper26 (renamed from Spatial26)\n- 28-step Metal Parallax Occlusion Mapping shader + shared 60 Hz motion hub\n- Live 60 FPS GPU Clock Depth cutout slider\n- Isolated `spatial26-depth` CoreML helper binary (crash-free on 3 GB iPhone X)",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

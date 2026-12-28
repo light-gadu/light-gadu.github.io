@@ -15,6 +15,11 @@ Section: Tweaks
 Description: iOS 26/27-style floating Liquid Glass video player for AVPlayerViewController with brightness/volume/seek gestures.
 Author: Light Gadu
 Name: GlassPlayer26
+SileoDepiction: https://light-gadu.github.io/depictions/com.light.glassplayer26.json
+Depiction: https://light-gadu.github.io/depictions/web/com.light.glassplayer26.html
+Icon: https://light-gadu.github.io/assets/icons/com.light.glassplayer26.png
+Homepage: https://github.com/light-gadu/GlassPlayer26
+Tag: compatible::ios15, compatible::ios16, purpose::extension
 
 Package: com.light.ihapticspro
 Version: 0.2-1
@@ -33,6 +38,11 @@ Section: Tweaks
 Description: O-Haptics-style CoreHaptics engine for rootless iOS 15/16: dynamic Cover Sheet pull haptics, ramping slider ticks (CC brightness/volume, UISlider, volume HUD), tactile controls, SpringBoard gestures, 7 presets, JSON import/export, and live playground.
 Author: Light Gadu
 Name: iHaptics Pro
+SileoDepiction: https://light-gadu.github.io/depictions/com.light.ihapticspro.json
+Depiction: https://light-gadu.github.io/depictions/web/com.light.ihapticspro.html
+Icon: https://light-gadu.github.io/assets/icons/com.light.ihapticspro.png
+Homepage: https://github.com/light-gadu/iHapticsPro
+Tag: compatible::ios15, compatible::ios16, purpose::extension
 
 Package: com.light.rightback
 Version: 0.1-1
@@ -51,6 +61,34 @@ Section: Tweaks
 Description: Android-style right-edge back gesture for iOS 15/16 rootless, with optional close-app when at root.
 Author: Light Gadu
 Name: RightBack
+SileoDepiction: https://light-gadu.github.io/depictions/com.light.rightback.json
+Depiction: https://light-gadu.github.io/depictions/web/com.light.rightback.html
+Icon: https://light-gadu.github.io/assets/icons/com.light.rightback.png
+Homepage: https://github.com/light-gadu/RightBack
+Tag: compatible::ios15, compatible::ios16, purpose::extension
+
+Package: com.light.spatialwallpaper26
+Version: 0.1-1
+Architecture: iphoneos-arm64
+Maintainer: Light Gadu
+Installed-Size: 808
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.light.spatial26
+Replaces: com.light.spatial26
+Filename: debs/com.light.spatialwallpaper26_0.1-1_iphoneos-arm64.deb
+Size: 103216
+MD5sum: 21e1b89e66b8c2a55b690b50371ee295
+SHA1: 4b051e49e160e9df28c243209d220fde9c361ab0
+SHA256: f5ad728e7f8e65cd021aeaa849980fd9a2424a5604732d7b715837405bb9ad5c
+Section: Tweaks
+Description: Port of iOS 26 Spatial Scene 3D parallax Lock Screen wallpaper for rootless iOS 15/16. Powered by Metal ray-marched Parallax Occlusion Mapping, CoreMotion gyro tracking, live GPU Clock Depth cutout, and Depth Anything V2 CoreML (with Vision fallback).
+Author: Light Gadu
+Name: SpatialWallpaper26
+SileoDepiction: https://light-gadu.github.io/depictions/com.light.spatialwallpaper26.json
+Depiction: https://light-gadu.github.io/depictions/web/com.light.spatialwallpaper26.html
+Icon: https://light-gadu.github.io/assets/icons/com.light.spatialwallpaper26.png
+Homepage: https://github.com/light-gadu/SpatialWallpaper26
+Tag: compatible::ios15, compatible::ios16, purpose::extension
 
 Package: com.light.vanish
 Version: 0.1-1
@@ -69,4 +107,8 @@ Section: Tweaks
 Description: Discreet calendar utility with quick app visibility control for rootless iOS 15/16.
 Author: Light Gadu
 Name: Vanish
-
+SileoDepiction: https://light-gadu.github.io/depictions/com.light.vanish.json
+Depiction: https://light-gadu.github.io/depictions/web/com.light.vanish.html
+Icon: https://light-gadu.github.io/assets/icons/com.light.vanish.png
+Homepage: https://github.com/light-gadu/Vanish
+Tag: compatible::ios15, compatible::ios16, purpose::extension

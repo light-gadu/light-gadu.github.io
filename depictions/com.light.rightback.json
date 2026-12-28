@@ -1,0 +1,100 @@
+{
+  "minVersion": "0.1",
+  "headerImage": "https://light-gadu.github.io/assets/headers/com.light.rightback.png",
+  "tintColor": "#1B9E68",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "## RightBack\n\nBrings **Android's universal right-side back gesture** to iOS 15 / 16 \u2014 swipe inward from the right (or left) edge anywhere to navigate back or close the app at root.\n\n### Features\n- **Right & Left Edge Back Gestures** with customizable active vertical height range (up to full screen height)\n- **Optional Close App at Root** when there is no screen left to pop\n- **Tuned Diagonal Swipe Tolerance** for reliable, snappy one-handed triggers\n- **Full Customization** in Settings with no `Cephei` dependency\n\n### Disclaimer\n> **Use at your own risk.** Vibe coded with AI assistance and provided *as is* without warranty.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Information"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "0.1-1"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Released",
+          "text": "2026-12-27"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Developer",
+          "text": "Light Gadu"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Compatibility",
+          "text": "iOS 15.0 \u2013 16.x (Rootless)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Architecture",
+          "text": "iphoneos-arm64"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Section",
+          "text": "Tweaks"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "License",
+          "text": "MIT (Open Source)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Price",
+          "text": "Free"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Links"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Source Code (GitHub)",
+          "action": "https://github.com/light-gadu/RightBack"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Report an Issue",
+          "action": "https://github.com/light-gadu/RightBack/issues"
+        }
+      ]
+    },
+    {
+      "tabname": "Changelog",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 0.1-1  (2026-12-27)",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Initial public release as RightBack\n- Added configurable vertical height ranges for left & right edges\n- Improved diagonal swipe recognition",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

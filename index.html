@@ -6,21 +6,48 @@
   <title>Light Gadu Repo</title>
   <style>
     :root { color-scheme: light dark; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
-    body { max-width: 560px; margin: 48px auto; padding: 0 20px; text-align: center; }
-    img { width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 8px 24px rgba(0,0,0,.15); }
+    body { max-width: 640px; margin: 40px auto; padding: 0 20px 56px; text-align: center; }
+    .logo { width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 8px 24px rgba(0,0,0,.15); }
     h1 { margin: 16px 0 6px; font-size: 28px; }
     p { color: #666; line-height: 1.5; }
-    .btn { display: inline-block; margin: 18px 8px 0; padding: 12px 22px; border-radius: 12px; background: #ed3d38; color: #fff; text-decoration: none; font-weight: 600; }
-    code { display: block; margin-top: 20px; padding: 10px 14px; border-radius: 10px; background: rgba(127,127,127,.12); font-size: 14px; }
-    .meta { margin-top: 28px; font-size: 13px; color: #888; }
+    .btn { display: inline-block; margin: 16px 8px 0; padding: 12px 22px; border-radius: 12px; background: #ed3d38; color: #fff; text-decoration: none; font-weight: 600; }
+    code { display: block; margin-top: 18px; padding: 10px 14px; border-radius: 10px; background: rgba(127,127,127,.12); font-size: 14px; }
+    .list { margin-top: 28px; text-align: left; }
+    .card { display: flex; align-items: center; gap: 12px; padding: 12px 14px; margin-bottom: 10px; border-radius: 14px; background: rgba(127,127,127,.09); text-decoration: none; color: inherit; }
+    .card img { width: 46px; height: 46px; border-radius: 12px; flex-shrink: 0; }
+    .card strong { display: block; font-size: 16px; }
+    .card span { display: block; font-size: 13px; opacity: .72; }
+    .meta { margin-top: 24px; font-size: 13px; color: #888; }
   </style>
 </head>
 <body>
-  <img src="CydiaIcon.png" alt="Light Gadu Repo">
+  <img class="logo" src="CydiaIcon.png" alt="Light Gadu Repo">
   <h1>Light Gadu Repo</h1>
-  <p>Rootless iOS 15/16 jailbreak tweaks repository (Dopamine / <code>iphoneos-arm64</code>).</p>
+  <p>Open-source rootless iOS 15/16 jailbreak tweaks (Dopamine / <code>iphoneos-arm64</code>).</p>
   <a class="btn" href="sileo://source/https://light-gadu.github.io/">Add to Sileo</a>
   <code>https://light-gadu.github.io/</code>
-  <p class="meta">Requires <strong>CCSupport</strong> for the Vanish Sync Control Center toggle.</p>
+  <div class="list">
+    <a class="card" href="depictions/web/com.light.spatialwallpaper26.html">
+      <img src="assets/icons/com.light.spatialwallpaper26.png" alt="">
+      <div><strong>SpatialWallpaper26</strong><span>iOS 26 3D parallax Lock Screen wallpaper &amp; live Clock Depth</span></div>
+    </a>
+    <a class="card" href="depictions/web/com.light.ihapticspro.html">
+      <img src="assets/icons/com.light.ihapticspro.png" alt="">
+      <div><strong>iHaptics Pro</strong><span>O-Haptics CoreHaptics engine, Cover Sheet pull &amp; 7 presets</span></div>
+    </a>
+    <a class="card" href="depictions/web/com.light.glassplayer26.html">
+      <img src="assets/icons/com.light.glassplayer26.png" alt="">
+      <div><strong>GlassPlayer26</strong><span>iOS 26 Liquid Glass AVPlayer with swipe gestures</span></div>
+    </a>
+    <a class="card" href="depictions/web/com.light.rightback.html">
+      <img src="assets/icons/com.light.rightback.png" alt="">
+      <div><strong>RightBack</strong><span>Android-style right-edge back gesture &amp; close-app</span></div>
+    </a>
+    <a class="card" href="depictions/web/com.light.vanish.html">
+      <img src="assets/icons/com.light.vanish.png" alt="">
+      <div><strong>Vanish</strong><span>Discreet calendar utility &amp; quick app hiding (needs CCSupport)</span></div>
+    </a>
+  </div>
+  <p class="meta">All tweaks are open source (MIT). Vibe coded — use at your own risk.</p>
 </body>
 </html>

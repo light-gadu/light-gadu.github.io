@@ -1,0 +1,100 @@
+{
+  "minVersion": "0.1",
+  "headerImage": "https://light-gadu.github.io/assets/headers/com.light.vanish.png",
+  "tintColor": "#C92A2A",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "## Vanish\n\nAn **Amarok-inspired app hider** for Dopamine rootless (iOS 15 / 16), discreetly disguised as a calendar utility named **Vanish**.\n\n### Features\n- **True Pure Hide Mode** \u2014 hide selected apps from Home Screen, App Library, and **Spotlight (including App Store Top Hit)**\n- **Clean Unhide** \u2014 brings apps back without cluttering your Home Screen layout\n- **Vanish Sync Control Center Toggle** (requires `CCSupport`) for one-tap Hide / Unhide\n- **Auto-Hide on Screen Off** so hidden apps vanish automatically when you lock your phone\n- **Disguised Calendar Entry** \u2014 triple-tap the month header to open (optional passcode/Face ID toggle)\n\n### Disclaimer\n> **Use at your own risk.** Vibe coded with AI assistance and provided *as is* without warranty.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Information"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "0.1-1"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Released",
+          "text": "2026-12-27"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Developer",
+          "text": "Light Gadu"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Compatibility",
+          "text": "iOS 15.0 \u2013 16.x (Rootless)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Architecture",
+          "text": "iphoneos-arm64"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Section",
+          "text": "Tweaks"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "License",
+          "text": "MIT (Open Source)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Price",
+          "text": "Free"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Links"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Source Code (GitHub)",
+          "action": "https://github.com/light-gadu/Vanish"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Report an Issue",
+          "action": "https://github.com/light-gadu/Vanish/issues"
+        }
+      ]
+    },
+    {
+      "tabname": "Changelog",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 0.1-1  (2026-12-27)",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Initial public release as Vanish\n- Disguised calendar UI + triple-tap unlock + CC toggle\n- Fixed Spotlight App Store Top Hit leak & clean unhide",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}

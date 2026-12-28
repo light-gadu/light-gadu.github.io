@@ -8,15 +8,55 @@ mkdir -p debs
 # Generate Packages index for rootless iphoneos-arm64 packages.
 dpkg-scanpackages -m ./debs /dev/null > Packages
 
-# Normalize Filename paths (strip leading ./) so APT/Sileo resolves cleanly.
+# Normalize Filename paths and enrich every stanza with Sileo fields.
 python3 - <<'PY'
 from pathlib import Path
-import hashlib, os
+
+BASE = "https://light-gadu.github.io"
+HOMEPAGES = {
+    "com.light.spatialwallpaper26": "https://github.com/light-gadu/SpatialWallpaper26",
+    "com.light.ihapticspro": "https://github.com/light-gadu/iHapticsPro",
+    "com.light.glassplayer26": "https://github.com/light-gadu/GlassPlayer26",
+    "com.light.rightback": "https://github.com/light-gadu/RightBack",
+    "com.light.vanish": "https://github.com/light-gadu/Vanish",
+}
 
 p = Path("Packages")
-text = p.read_text(encoding="utf-8")
-text = text.replace("Filename: ./debs/", "Filename: debs/")
-p.write_text(text, encoding="utf-8")
+raw = p.read_text(encoding="utf-8")
+blocks = [b for b in raw.strip().split("\n\n") if b.strip()]
+out_blocks = []
+
+for block in blocks:
+    lines = block.splitlines()
+    pkg_id = None
+    filtered = []
+    for line in lines:
+        if line.startswith("Filename: ./debs/"):
+            line = line.replace("Filename: ./debs/", "Filename: debs/", 1)
+        if line.startswith("Package: "):
+            pkg_id = line.split(": ", 1)[1].strip()
+        if line.startswith(("SileoDepiction:", "Depiction:", "Icon:", "Homepage:", "Tag:")):
+            continue
+        filtered.append(line)
+
+    if pkg_id:
+        dep_json = Path(f"depictions/{pkg_id}.json")
+        dep_html = Path(f"depictions/web/{pkg_id}.html")
+        icon_png = Path(f"assets/icons/{pkg_id}.png")
+        if dep_json.exists():
+            filtered.append(f"SileoDepiction: {BASE}/depictions/{pkg_id}.json")
+        if dep_html.exists():
+            filtered.append(f"Depiction: {BASE}/depictions/web/{pkg_id}.html")
+        if icon_png.exists():
+            filtered.append(f"Icon: {BASE}/assets/icons/{pkg_id}.png")
+        if pkg_id in HOMEPAGES:
+            filtered.append(f"Homepage: {HOMEPAGES[pkg_id]}")
+        filtered.append("Tag: compatible::ios15, compatible::ios16, purpose::extension")
+
+    out_blocks.append("\n".join(filtered))
+
+p.write_text("\n\n".join(out_blocks) + "\n", encoding="utf-8")
+print(f"Enriched {len(out_blocks)} package stanza(s) with SileoDepiction/Depiction/Icon/Homepage/Tag")
 PY
 
 gzip -9c Packages > Packages.gz
@@ -44,7 +84,7 @@ lines = [
     "Codename: ios",
     "Architectures: iphoneos-arm64",
     "Components: main",
-    "Description: Rootless iOS 15/16 tweaks repository.",
+    "Description: Open-source rootless iOS 15/16 tweaks repository by Light Gadu.",
 ]
 
 for header, algo in [("MD5Sum", "md5"), ("SHA1", "sha1"), ("SHA256", "sha256")]:
