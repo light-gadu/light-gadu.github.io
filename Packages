@@ -16,6 +16,24 @@ Description: iOS 26/27-style floating Liquid Glass video player for AVPlayerView
 Author: Light Gadu
 Name: GlassPlayer26
 
+Package: com.light.ihapticspro
+Version: 0.2-1
+Architecture: iphoneos-arm64
+Maintainer: Light Gadu
+Installed-Size: 680
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.light.ohaptics
+Replaces: com.light.ohaptics
+Filename: debs/com.light.ihapticspro_0.2-1_iphoneos-arm64.deb
+Size: 95742
+MD5sum: abf8bf569099ebc4951ef7b52b6352d8
+SHA1: a9afaa948ee265878e45e22d6ec529c8e293860d
+SHA256: 8c51c52298693671403a447dbc465c705062929b9f520a828d2a7af966be19f7
+Section: Tweaks
+Description: O-Haptics-style CoreHaptics engine for rootless iOS 15/16: dynamic Cover Sheet pull haptics, ramping slider ticks (CC brightness/volume, UISlider, volume HUD), tactile controls, SpringBoard gestures, 7 presets, JSON import/export, and live playground.
+Author: Light Gadu
+Name: iHaptics Pro
+
 Package: com.light.rightback
 Version: 0.1-1
 Architecture: iphoneos-arm64
