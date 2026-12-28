@@ -23,7 +23,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "0.1.1-1"
+          "text": "0.1.2-1"
         },
         {
           "class": "DepictionTableTextView",
@@ -88,6 +88,17 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 0.1.2-1  (2026-12-28)",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Step 1 now clearly shows **Step 1: AI Depth Model \u2014 Done \u2713** once the AI model is downloaded",
+          "useSpacing": true
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "Version 0.1.1-1  (2026-12-28)",

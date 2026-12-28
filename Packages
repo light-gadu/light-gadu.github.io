@@ -68,18 +68,18 @@ Homepage: https://github.com/light-gadu/RightBack
 Tag: compatible::ios15, compatible::ios16, purpose::extension
 
 Package: com.light.spatialwallpaper26
-Version: 0.1.1-1
+Version: 0.1.2-1
 Architecture: iphoneos-arm64
 Maintainer: Light Gadu
 Installed-Size: 840
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Conflicts: com.light.spatial26
 Replaces: com.light.spatial26
-Filename: debs/com.light.spatialwallpaper26_0.1.1-1_iphoneos-arm64.deb
-Size: 112728
-MD5sum: 0ea9f782770232b6d8316daf019e642f
-SHA1: 9a71a53c5b91a1e066f4c77ca60f4518a6df868e
-SHA256: 35f182e08de0794382788eba88f74cf3b850922f417f44c149b3262e91620f1c
+Filename: debs/com.light.spatialwallpaper26_0.1.2-1_iphoneos-arm64.deb
+Size: 112720
+MD5sum: b6a07ddb88f151b825ff8faf7c667ca8
+SHA1: db1941cc6d1ff4590845ef66f4da88b21a4a49ec
+SHA256: 8ed4094917ebb7a7a6141052ec4a1920457caac98b402844867d5a46cbbc05b6
 Section: Tweaks
 Description: Port of iOS 26 Spatial Scene 3D parallax Lock Screen wallpaper for rootless iOS 15/16. Powered by Metal ray-marched Parallax Occlusion Mapping, CoreMotion gyro tracking, live GPU Clock Depth cutout, and Depth Anything V2 CoreML (with Vision fallback).
 Author: Light Gadu
