@@ -9,6 +9,24 @@
       "class": "DepictionStackView",
       "views": [
         {
+          "class": "DepictionHeaderView",
+          "title": "Demo"
+        },
+        {
+          "class": "DepictionVideoView",
+          "URL": "https://light-gadu.github.io/assets/demos/spatialwallpaper26-demo.mp4",
+          "width": 270,
+          "height": 480,
+          "alignment": 1,
+          "cornerRadius": 14,
+          "autoplay": true,
+          "loop": true,
+          "showPlaybackControls": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
           "class": "DepictionMarkdownView",
           "markdown": "## SpatialWallpaper26\n\nBring the **iOS 26 Spatial Scene 3D parallax Lock Screen wallpaper** to Dopamine rootless (iOS 15 / 16) for **any 2D photo or illustration**.\n\n### Quick Setup (After Installing)\n> **Works out of the box** using built-in Portrait / Vision depth. For exact **1:1 iOS 26 AI depth** on *any* photo, illustration, anime, or landscape (iOS 16+):\n\n1. Open **Settings \u2192 SpatialWallpaper26** and tap **Step 1: Download AI Depth Model (44 MB)** *(one-time download \u2014 no Mac needed!)*\n2. Tap **Step 2: Pick Wallpaper & Generate 3D** and choose any image\n3. In **Step 3: Live 3D Preview**, adjust **3D Strength** & **Clock Cutout Threshold**, then tap **Apply to Lock Screen**\n\n### Features\n- **28-Step Metal POM Shader** with 6-step binary refinement for silky volumetric parallax\n- **Live 60 FPS GPU Clock Depth Cutout** \u2014 drag the threshold slider and watch subjects slice over `10:31` in real time\n- **Depth Anything V2 Small (CoreML 6)** running in an isolated helper (`/var/jb/usr/libexec/spatial26-depth`) so Settings never hits memory limits \u2014 plus automatic Portrait & Vision fallbacks\n- **Interactive Live 3D Preview** with phone tilt, touch drag, Depth Map heatmap, Clock Depth toggle, and live sliders\n- **Smart Power Management** \u2014 pauses when unlocked, screen off, passcode visible, or in Low Power Mode\n\n### Disclaimer\n> **Use at your own risk.** Vibe coded with AI assistance and provided *as is* without warranty.",
           "useSpacing": true
@@ -81,6 +99,11 @@
           "class": "DepictionTableButtonView",
           "title": "Report an Issue",
           "action": "https://github.com/light-gadu/SpatialWallpaper26/issues"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Watch Demo Video (MP4)",
+          "action": "https://light-gadu.github.io/assets/demos/spatialwallpaper26-demo.mp4"
         }
       ]
     },
