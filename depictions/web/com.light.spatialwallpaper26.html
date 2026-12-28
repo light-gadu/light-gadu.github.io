@@ -12,6 +12,9 @@
     .icon { width: 56px; height: 56px; border-radius: 14px; }
     h1 { margin: 0; font-size: 24px; }
     .sub { margin: 2px 0 0; opacity: .7; font-size: 14px; }
+    .steps { background: rgba(46,109,245,.10); border: 1px solid rgba(46,109,245,.28); border-radius: 14px; padding: 14px 16px; margin: 16px 0; }
+    .steps h3 { margin: 0 0 8px; font-size: 16px; }
+    .steps ol { margin: 0; padding-left: 20px; font-size: 14px; }
     table { width: 100%; border-collapse: collapse; margin: 18px 0; }
     td { padding: 9px 4px; border-bottom: 1px solid rgba(127,127,127,.2); font-size: 14px; }
     td:first-child { opacity: .68; width: 42%; }
@@ -26,23 +29,29 @@
     <img class="icon" src="https://light-gadu.github.io/assets/icons/com.light.spatialwallpaper26.png" alt="">
     <div>
       <h1>SpatialWallpaper26</h1>
-      <p class="sub">by Light Gadu • v0.1-1 • Free</p>
+      <p class="sub">by Light Gadu • v0.1.1-1 • Free</p>
     </div>
   </div>
   <p>Port of the iOS 26 Spatial Scene 3D parallax Lock Screen wallpaper with Metal POM, gyroscope tracking, live GPU Clock Depth, and Depth Anything V2 CoreML.</p>
   <a class="btn" href="sileo://package/com.light.spatialwallpaper26">Open in Sileo</a>
   <a class="btn" href="https://github.com/light-gadu/SpatialWallpaper26">GitHub Source</a>
+  <div class="steps">
+    <h3>Quick Setup (After Installing)</h3>
+    <ol>
+      <li>Open <strong>Settings → SpatialWallpaper26</strong> and tap <strong>Step 1: Download AI Depth Model (44 MB)</strong> once for full 1:1 iOS 26 AI depth on any photo (optional — Vision fallback works out of the box).</li>
+      <li>Tap <strong>Step 2: Pick Wallpaper &amp; Generate 3D</strong> and choose any image.</li>
+      <li>Adjust <strong>3D Strength</strong> &amp; <strong>Clock Cutout Threshold</strong> in <strong>Step 3: Live 3D Preview</strong>, then tap <strong>Apply to Lock Screen</strong>.</li>
+    </ol>
+  </div>
   <table>
-    <tr><td>Version</td><td>0.1-1</td></tr>
+    <tr><td>Version</td><td>0.1.1-1</td></tr>
     <tr><td>Released</td><td>2026-12-28</td></tr>
     <tr><td>Developer</td><td>Light Gadu</td></tr>
-    <tr><td>Compatibility</td><td>iOS 15.0 – 16.x (Rootless)</td></tr>
+    <tr><td>Compatibility</td><td>iOS 15.0 – 16.x (Rootless; AI model iOS 16+)</td></tr>
     <tr><td>Architecture</td><td>iphoneos-arm64</td></tr>
     <tr><td>License</td><td>MIT (Open Source)</td></tr>
     <tr><td>Price</td><td>Free</td></tr>
   </table>
-  <h3>Changelog</h3>
-  <p style="font-size:14px;">- Initial release of SpatialWallpaper26 (renamed from Spatial26)<br>- 28-step Metal Parallax Occlusion Mapping shader + shared 60 Hz motion hub<br>- Live 60 FPS GPU Clock Depth cutout slider<br>- Isolated `spatial26-depth` CoreML helper binary (crash-free on 3 GB iPhone X)</p>
   <div class="note"><strong>Disclaimer:</strong> Vibe coded with AI assistance. Provided as is, use at your own risk.</div>
 </body>
 </html>
