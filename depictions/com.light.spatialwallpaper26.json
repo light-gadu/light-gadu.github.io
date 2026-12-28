@@ -24,6 +24,11 @@
           "showPlaybackControls": true
         },
         {
+          "class": "DepictionMarkdownView",
+          "markdown": "*Note: The Liquid Glass clock shown in the demo is from the [LiquidAss](https://github.com/winaviation-tweaks/liquidass) tweak and is not included in SpatialWallpaper26.*",
+          "useSpacing": true
+        },
+        {
           "class": "DepictionSeparatorView"
         },
         {
