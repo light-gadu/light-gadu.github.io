@@ -1,5 +1,5 @@
-Origin: Events Repo
-Label: Events Repo
+Origin: Light Gadu Repo
+Label: Light Gadu Repo
 Suite: stable
 Version: 1.0
 Codename: ios
@@ -7,20 +7,20 @@ Architectures: iphoneos-arm64
 Components: main
 Description: Rootless iOS 15/16 tweaks repository.
 MD5Sum:
- 7d3e580572e48856ea685044a264b97e 2807 Packages
- 432ad69cca3917156054f49d65854ebf 945 Packages.gz
- 5521e31fc90a613646f6841dc512dd9f 1109 Packages.bz2
- fc6006602f2e0d31538b8006d62b845d 980 Packages.xz
- 82f71946b3ca2637259fa4bc02cdea2a 905 Packages.zst
+ a3a9177db028a9aecbb82553666049d4 1929 Packages
+ 083abe9f83bfa94abb9607c7558f26a9 855 Packages.gz
+ 2cec7040ac76e80f91290b9d4d1be7d2 973 Packages.bz2
+ ad7800abd30fff5216f55d40b9305a67 924 Packages.xz
+ f56b98e20f8c2ae5a1001a8602cb8fe0 852 Packages.zst
 SHA1:
- e85cdbe509b3977ff10997eeaec58051e0713478 2807 Packages
- f9dc7f96975f8c10573aeda72eb4ddb2778f7ad9 945 Packages.gz
- d35734aac680f6791d6b952f44eab258c0b6bf3d 1109 Packages.bz2
- ced5ec3e969ba34db1ed0870cdedd96d02f6f615 980 Packages.xz
- 16fd2d1c7c4d5c146ea11217596e969354647de1 905 Packages.zst
+ f41c7528ec604a9cce11625de2b85fad317515a3 1929 Packages
+ 09f22bff8fcd8f7f24d3ce7d63741e7f232918fa 855 Packages.gz
+ c3a52440e05e0e9c3946d29e8b846168e0c822bb 973 Packages.bz2
+ 632ca9ff2ead6b3bc460bfb46aca6e7ac0e2597d 924 Packages.xz
+ 088752f446bd35b15a47fa6a1920c380522fe66b 852 Packages.zst
 SHA256:
- a5735af8a61a2b2343de84a2db841aa9a8905e377e6e267f1e30524d13a98c4e 2807 Packages
- dafc0a6268a00c2119897fc61a6be7bf00d51ffb5c7fcd3a3fa0d685a590bee9 945 Packages.gz
- 46ae0eb78142f18fe84da43746900c79c56b4ea69a6f88e82319c149a37f4ae9 1109 Packages.bz2
- 4f714b409ea5da71b61092feaf25e15010fd94deb81045dd800d07584f575ee5 980 Packages.xz
- 2a8328281e55c05a8d8453bbe4df343879caca46789cb4f3459520ae3c778359 905 Packages.zst
+ 316b3334b88d89129d6a2a76bcefd7c4d6d872d41f0d399fa901ac83c5cb7940 1929 Packages
+ c2a7764f93fccbd206e291238ea6b47b43c050391cb2cbd0e7697cba951d2a66 855 Packages.gz
+ 30f58d8ecbd45cac4bd8b0c530037b00a42990d22bf20a7c6e0dc5d342bf1f22 973 Packages.bz2
+ 54c057f5fd2b45899a66f5ca48a5a094abcbbd70e238b8ab2a71704f3a5604fc 924 Packages.xz
+ 1f901e1dfd3b3f7dfbef756d4fe9d8a9bb6483c7b92f3ba6a15b243c15f61e9a 852 Packages.zst

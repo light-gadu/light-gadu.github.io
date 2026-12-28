@@ -1,80 +1,54 @@
-Package: com.ashok.eventshide
-Version: 0.1.0-1
+Package: com.light.glassplayer26
+Version: 0.1-1
 Architecture: iphoneos-arm64
-Maintainer: Ashok
-Installed-Size: 796
-Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/com.ashok.eventshide_0.1.0-1_iphoneos-arm64.deb
-Size: 112660
-MD5sum: b4ca528aa5547e2af171754eee27e465
-SHA1: ae423aed6a714d9c0e82ff22daf228d2fa33093c
-SHA256: b6b2175f1ad218e9c0c63c06d40fc794f4fc43d752cbef13d3f9dae36c6537fd
+Maintainer: Light Gadu
+Installed-Size: 692
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.ashok.glassplayer
+Replaces: com.ashok.glassplayer
+Filename: debs/com.light.glassplayer26_0.1-1_iphoneos-arm64.deb
+Size: 112122
+MD5sum: 06dfd6a54673f93bedd82cb1c4244921
+SHA1: 7b99fc56e4c42059ee28dcc6aa8cee2f03a4673a
+SHA256: c9d8182048fada22aba1c9a2973848761532006ea0f41cce48a3c3c449c6e317
 Section: Tweaks
-Description: Discreet calendar utility with quick app visibility control for rootless iOS 15/16.
-Author: Ashok
-Name: Events
+Description: iOS 26/27-style floating Liquid Glass video player for AVPlayerViewController with brightness/volume/seek gestures.
+Author: Light Gadu
+Name: GlassPlayer26
 
-Package: com.ashok.eventshide
-Version: 0.1.1-1
+Package: com.light.rightback
+Version: 0.1-1
 Architecture: iphoneos-arm64
-Maintainer: Ashok
-Installed-Size: 828
-Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/com.ashok.eventshide_0.1.1-1_iphoneos-arm64.deb
-Size: 129094
-MD5sum: 13452a99390ebb3877c28d6288c4b68e
-SHA1: c4c2f4b9a1bfaa88da2f211076d09ad5e4424b43
-SHA256: 1f1c37327147ff6a92d7210fb9f9599260a32acbbf1d1504d3f3b5c87a12c790
-Section: Tweaks
-Description: Discreet calendar utility with quick app visibility control for rootless iOS 15/16.
-Author: Ashok
-Name: Events
-
-Package: com.ashok.eventshide
-Version: 0.1.2-1
-Architecture: iphoneos-arm64
-Maintainer: Ashok
-Installed-Size: 860
-Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/com.ashok.eventshide_0.1.2-1_iphoneos-arm64.deb
-Size: 133086
-MD5sum: 0c25b3773b2b0aff3f38ec76e6348a15
-SHA1: bb2ed96836bfba90e3dfdfcf44832aab644004e0
-SHA256: f3bb6321264f1cc71966af3b5a2ab4ed323a1556d10550b6f2478b14eaa9c0a9
-Section: Tweaks
-Description: Discreet calendar utility with quick app visibility control for rootless iOS 15/16.
-Author: Ashok
-Name: Events
-
-Package: com.ashok.eventshide
-Version: 0.1.3-1
-Architecture: iphoneos-arm64
-Maintainer: Ashok
-Installed-Size: 860
-Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/com.ashok.eventshide_0.1.3-1_iphoneos-arm64.deb
-Size: 134678
-MD5sum: 52f86c4faf9f9c4d4dc82020a646c62f
-SHA1: d2816163c428f5e1c243304cb138263d817c144d
-SHA256: 0976c8f2e83a241179bb31cfecfde1314a5c796b2809dda74a2eae794477f11b
-Section: Tweaks
-Description: Discreet calendar utility with quick app visibility control for rootless iOS 15/16.
-Author: Ashok
-Name: Events
-
-Package: com.ashok.rightback
-Version: 0.1.2-1
-Architecture: iphoneos-arm64
-Maintainer: Ashok
+Maintainer: Light Gadu
 Installed-Size: 440
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: debs/com.ashok.rightback_0.1.2-1_iphoneos-arm64.deb
-Size: 39252
-MD5sum: 8aa93a2e1a1d54fe3b0432516600039b
-SHA1: d072b2e35775f375a9e39fc01a8c29309abb641d
-SHA256: 18fa057bdf13d2c71c5edd41d97a3c23f67485ae78aeeadb3ce9f7200c153339
+Conflicts: com.ashok.rightback
+Replaces: com.ashok.rightback
+Filename: debs/com.light.rightback_0.1-1_iphoneos-arm64.deb
+Size: 39282
+MD5sum: 807cc14275d265499a9ec4ca18bbb534
+SHA1: 5dc5ccf3ebbc8365e0f01ca0b38cab97144131e5
+SHA256: 6f6d21562f5d263ec80464529030ec6c2472cd24be3786fcb450270c42534f2a
 Section: Tweaks
 Description: Android-style right-edge back gesture for iOS 15/16 rootless, with optional close-app when at root.
-Author: Ashok
+Author: Light Gadu
 Name: RightBack
+
+Package: com.light.vanish
+Version: 0.1-1
+Architecture: iphoneos-arm64
+Maintainer: Light Gadu
+Installed-Size: 860
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Conflicts: com.ashok.eventshide
+Replaces: com.ashok.eventshide
+Filename: debs/com.light.vanish_0.1-1_iphoneos-arm64.deb
+Size: 134698
+MD5sum: f72ede707e37c8a30ae18f9f46bcd436
+SHA1: 202032f4eacf3133638e69a9d98dabde745cb000
+SHA256: f5b1dc10188d2b15eeafdc71bda4ab36048a3f68dd6a83485245986871a362a7
+Section: Tweaks
+Description: Discreet calendar utility with quick app visibility control for rootless iOS 15/16.
+Author: Light Gadu
+Name: Vanish
 

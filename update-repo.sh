@@ -37,8 +37,8 @@ def digest(path, algo):
     return h.hexdigest()
 
 lines = [
-    "Origin: Events Repo",
-    "Label: Events Repo",
+    "Origin: Light Gadu Repo",
+    "Label: Light Gadu Repo",
     "Suite: stable",
     "Version: 1.0",
     "Codename: ios",
